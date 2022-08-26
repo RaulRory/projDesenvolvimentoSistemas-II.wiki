@@ -1,1 +1,0 @@
-Olá, sou JIAN FENG CHEN. Estou trabalhando de engenheiro de rede, estou estudando e preparando para tirar algum certificado de Cisco. Gosto de animais, então queremos ter uma pesquisa sobre o veterinário. 
