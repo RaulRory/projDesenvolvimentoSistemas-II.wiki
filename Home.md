@@ -1,12 +1,13 @@
 
 ### **Henrique Huang**
-Sou Henrique Huang da turma de 03J,estou no grupo de Raul e Jian Fengchen.
-Estou interessado nos processos de negócios de consultas veterinárias.
+Me chamo Henrique Huang, falo chinês além do português, pois sou descendente de chinês. 
+Gosto de jogar basquete e jogos onlines. 
+Atualmente, não trabalho na área, mas eu manjo mais no front-end, sei utilizar React.js além de HTML e CSS básicos.
 
 ***
 
 ### **Raul Rory**
-Meu nome é Raul Rory, mais conhecido como Rory, gosto de musica, tocar violao e beber MUITA cerveja.
+Meu nome é Raul Rory, mais conhecido como Rory, gosto de musica, tocar violão e beber MUITA cerveja.
 Trabalho com programação faz mais de 2 anos, atualmente utilizo o runtime Node.Js para desenvolver as aplicações.
 Gosto de novos desafios e estou buscando sempre aprimorar o meu conhecimento tentando resolver todos os probelmas possives através da programação.
 
