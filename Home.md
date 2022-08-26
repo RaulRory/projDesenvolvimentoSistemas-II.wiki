@@ -14,6 +14,10 @@ Gosto de novos desafios e estou buscando sempre aprimorar o meu conhecimento ten
 ***
 
 ### **JIAN FENG CHEN**
+Olá, sou JIAN FENG CHEN. Estou trabalhando de engenheiro de rede, estou estudando e preparando para tirar algum certificado de Cisco. Gosto de animais, então queremos ter uma pesquisa sobre o veterinário.
+
+***
+
 
 ### **Proposta do Projeto**
 Buscamos criar um projeto onde vamos aproximar clínicas veterinárias com os clientes, 
