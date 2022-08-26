@@ -13,6 +13,8 @@ Gosto de novos desafios e estou buscando sempre aprimorar o meu conhecimento ten
 
 ***
 
+### **JIAN FENG CHEN**
+
 ### **Proposta do Projeto**
 Buscamos criar um projeto onde vamos aproximar clínicas veterinárias com os clientes, 
 podendo escolher entre ir até uma clínica ou agendar a consulta do seu pet com uma veterinária automata para ir ate sua casa.
