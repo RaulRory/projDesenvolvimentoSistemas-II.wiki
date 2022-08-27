@@ -19,7 +19,10 @@ Olá, sou JIAN FENG CHEN. Estou trabalhando de engenheiro de rede, estou estudan
 
 ***
 
+### **Lucas Lanzani**
+Olá, sou Lucas Lanzani, mais conhecido como Lanzani. Faço parte da atlética jogando futsal e handball, paixão maior que essa só pelo meu Timão. No momento não estou trabalhando mas pretendo seguir na área de BI/CRM.
 
+***
 ### **Proposta do Projeto**
 Buscamos criar um projeto onde vamos aproximar clínicas veterinárias com os clientes, 
 podendo escolher entre ir até uma clínica ou agendar a consulta do seu pet com uma veterinária automata para ir ate sua casa.
