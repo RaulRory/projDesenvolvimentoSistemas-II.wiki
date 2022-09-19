@@ -3,6 +3,7 @@
 
 # **Versão 1.1
 ![Diagrama de class(v2)](https://user-images.githubusercontent.com/99227897/190942555-15dc04c5-6bea-4f4a-b6a0-80527f5982d9.jpg)
-**
+
+
 
 
