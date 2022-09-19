@@ -1,6 +1,5 @@
 # **Caso de Uso**
-Você pode baixar o modelo do caso de uso em PDF [aqui](https://github.com/RaulRory/projDesenvolvimentoSistemas-II/files/9592797/useCaseWebClinicPet.pdf)
-![useCaseWebClinicPet](https://user-images.githubusercontent.com/38362006/190880323-8b9d289c-21fb-4244-9e5a-6e9b8b1f7670.png)
+![Diagrama de casos de uso(v1)](https://user-images.githubusercontent.com/99227897/190942327-3e9e0767-d11d-4c6f-80eb-1ceaf27db731.jpg)
 
 # **Protótipo**
  
