@@ -4,9 +4,9 @@
 ## Versão2
 ![Diagrama de casos de uso(v2)](https://user-images.githubusercontent.com/99227897/193487346-0cfa5dec-4145-4afe-addf-b34f56e44904.jpg)
 # **Protótipo**
-Link do figma
-[Protótipo](https://www.figma.com/file/P5oo19Nd2BC3hHPQvaQ3xQ/Web-Clinic?node-id=0%3A1)
-
+## Henrique
+### [Solicitar serviço](https://www.figma.com/file/P5oo19Nd2BC3hHPQvaQ3xQ/Solicitar-servi%C3%A7o?node-id=0%3A1)
+## Raul
 ![Form de Busca](https://user-images.githubusercontent.com/38362006/190884993-eb8b0b7c-456d-4ba0-a205-d8cc7cc9acf1.png)
 
 
