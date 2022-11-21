@@ -7,6 +7,10 @@
 # **Versão 1.2**
 ![Diagrama de class(v3)](https://user-images.githubusercontent.com/100803558/200446237-c56151d5-76a5-4ab3-a480-421364f8643b.jpg)
 
+# **Versão 1.3**
+![Diagrama de classe(v4)](https://user-images.githubusercontent.com/99227897/203075142-c884cc1e-ce25-4c34-bdb4-f963823ad221.png)
+
+
 
 
 
