@@ -16,6 +16,8 @@ V3
 ## Caso de Uso: Avaliar
 PDF:[Avaliar.pdf](https://github.com/RaulRory/projDesenvolvimentoSistemas-II/files/9925395/Avaliar.pdf)
 ![Avaliar](https://user-images.githubusercontent.com/100803558/199639883-6ee525c7-eb04-467a-8f15-7cb96bd286dc.jpg)
+V2
+![AvaliarSequencia](https://user-images.githubusercontent.com/99227897/205769148-910485b4-9d46-47fc-b44b-4fd1e9e6a913.jpg)
 
 
 # Lucas Lanzani
