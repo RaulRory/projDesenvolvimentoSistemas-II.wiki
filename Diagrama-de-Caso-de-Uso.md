@@ -10,4 +10,6 @@
 ![Form de Busca](https://user-images.githubusercontent.com/38362006/190884993-eb8b0b7c-456d-4ba0-a205-d8cc7cc9acf1.png)
 
 ## Lucas Lanzani
+### [Receber Serviço][prototipo 1.pdf](https://github.com/RaulRory/projDesenvolvimentoSistemas-II/files/10158153/prototipo.1.pdf)
 ![prototipo dois](https://user-images.githubusercontent.com/28582543/205749310-01d6d3ce-f737-454f-9b60-5b1e3bc08627.jpg)
+
