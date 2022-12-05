@@ -24,6 +24,7 @@ IMG:[DiagramadeSequencia_ReceberServico](https://user-images.githubusercontent.c
 ![DiagramadeSequencia_ReceberServico](https://user-images.githubusercontent.com/28582543/205746970-fce170ec-beaa-4789-80e8-30019bc019a4.jpeg)
 
 # Raul Rory
-## Caso de uso: Pagar
+## Caso deuso: Pagar
+PDF: [pagar.pdf](https://github.com/RaulRory/projDesenvolvimentoSistemas-II/files/10158853/pagar.pdf)
 ![Pagar](https://user-images.githubusercontent.com/38362006/205766959-030b75f9-1809-49f2-9d0d-602c3941e5e5.png)
-
+pagar
