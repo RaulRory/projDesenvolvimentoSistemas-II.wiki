@@ -6,8 +6,9 @@ PDF:
 
 PDF:[Diagrama de classe de projeto(v2).pdf](https://github.com/RaulRory/projDesenvolvimentoSistemas-II/files/10097374/Diagrama.de.classe.de.projeto.v2.pdf)
 ![Diagrama de classe de projeto(v2)](https://user-images.githubusercontent.com/99227897/204116424-d5b4b1f8-b2c8-479c-a1ff-05362e0a6b3b.png)
+V3
+![Diagrama de classe de projeto(v3)](https://user-images.githubusercontent.com/99227897/205764867-9cf9c75a-8e51-4667-a360-5e518cf284df.jpg)
 
-![Diagrama de classe de projeto(v3)](https://user-images.githubusercontent.com/99227897/205649006-0988766b-96fe-4a31-be4f-707f5fe8e0c9.jpg)
 
 # Lucas Lanzani
 ## Recebe Serviço
