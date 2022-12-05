@@ -18,3 +18,8 @@ PDF:[Avaliar.pdf](https://github.com/RaulRory/projDesenvolvimentoSistemas-II/fil
 ![Avaliar](https://user-images.githubusercontent.com/100803558/199639883-6ee525c7-eb04-467a-8f15-7cb96bd286dc.jpg)
 
 
+# Lucas Lanzani
+## Caso de Uso: Receber Serviço
+IMG:[DiagramadeSequencia_ReceberServico](https://user-images.githubusercontent.com/28582543/205746970-fce170ec-beaa-4789-80e8-30019bc019a4.jpeg)
+![DiagramadeSequencia_ReceberServico](https://user-images.githubusercontent.com/28582543/205746970-fce170ec-beaa-4789-80e8-30019bc019a4.jpeg)
+
