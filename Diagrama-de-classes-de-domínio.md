@@ -10,6 +10,10 @@
 # **Versão 1.3**
 ![Diagrama de classe(v4)](https://user-images.githubusercontent.com/99227897/203076970-0487fd60-5d99-4f8d-90b0-ac98eac2042f.png)
 
+# **Versão 1.4**
+![Diagrama de classe(v5)](https://user-images.githubusercontent.com/99227897/205534117-c870fab5-48b1-4131-8c58-ec915d399316.png)
+
+
 
 
 
