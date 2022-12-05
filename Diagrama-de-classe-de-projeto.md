@@ -9,6 +9,10 @@ PDF:[Diagrama de classe de projeto(v2).pdf](https://github.com/RaulRory/projDese
 V3
 ![Diagrama de classe de projeto(v3)](https://user-images.githubusercontent.com/99227897/205764867-9cf9c75a-8e51-4667-a360-5e518cf284df.jpg)
 
+# Jian FengChen
+## Avaliar
+![AvaliarProjeto](https://user-images.githubusercontent.com/99227897/205771152-d68c5c26-9478-43fa-b996-555a2c65e118.jpg)
+
 
 # Lucas Lanzani
 ## Recebe Serviço
